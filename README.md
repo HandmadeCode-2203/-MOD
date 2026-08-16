@@ -2,8 +2,6 @@
 基本全てAIに作らせたMODなのでクオリティはそこまで高くありません。
 
 MOD説明↓
-inventoryextension　MOD
-Gキーを押すと追加インベントリを表示します。
 
 iron2redstone MOD
 クラフトで鉄二個を並べるとレッドストーン４個に変換します。
